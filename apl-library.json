@@ -1,0 +1,20 @@
+{
+  "name": "life3d_rgb",
+  "package": "life3d-rgb",
+  "version": "1.0.0",
+  "title": "مكتبة life3d_rgb للغة APL",
+  "description": "مكتبة life3d_rgb للغة APL. كلمات عربية للغة APL تلف حزمة life3d_rgb.",
+  "entry": "life3d_rgb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "life3d-rgb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "life3d_rgb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-life3d_rgb"
+}
