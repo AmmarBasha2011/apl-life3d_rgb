@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة life3d_rgb للغة APL
 
 مكتبة life3d_rgb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `life3d_rgb`.
